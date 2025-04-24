@@ -136,11 +136,33 @@ Servo mootor - seda kontrollitakse Arduinost elektriimpulsside saatmine.
 
 ***
 
-## Arduino Projects
+# Arduino Projects
 
-### Project 01 - Get to Know Your Tools
+## Project 01 - Get to Know Your Tools
 ![image](https://github.com/user-attachments/assets/5ef11cd7-fa77-4402-abc2-bda1eb9d0755)
 ![image](https://github.com/user-attachments/assets/5520ec88-3db9-4b49-b455-94765bb810fc)
 
+***
+
+## Project 02 -  Spaceship Interface
+
+![image](https://github.com/user-attachments/assets/e6e62c27-ef69-4f17-a239-543f01fd8741)
+
+***
+## Project 03 - Love-o-Meter
+![image](https://github.com/user-attachments/assets/f09492d7-5c03-4620-80c1-ee1726d84a1b)
+
+***
+
+## Project 04 - Color Mixing Lamp
+![image](https://github.com/user-attachments/assets/c7f106f2-f299-4009-994a-f86674064f71)
+
+***
+## Project 05 - Mood Cue
+![image](https://github.com/user-attachments/assets/0ab07273-0820-4c64-89c7-87446c3fd155)
+
+***
+## Project 06 - Light Theremin
+![image](https://github.com/user-attachments/assets/bab68cca-9bc8-46ba-b359-bb85073a4cd1)
 
 
