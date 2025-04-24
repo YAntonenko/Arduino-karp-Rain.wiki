@@ -44,7 +44,7 @@ leivalaud või teie Arduino. Need magnetväljad tõmbavad magneteid ligi ja tõr
 ***
 ### Diood
 
-Diood – tagab elektrivoolu ainult ühes dioodis rektsioon. Kasulik, kui teil on mootor või muu suur voolu-/pingekoormus teie vooluringis. Dioodid on polariseeritud, mis tähendab, et nende vooluringi paigutamise suund on oluline. Paigutatud ühel viisil lasevad nad voolu läbi. Teisel pool asetatud, blokeerivad nad selle. Anood pool ühendub üldiselt kõrgema punktiga energiat teie vooluringis. Katood tavaliselt ühendub madalama energia punktiga või maapinnale. Katoodile on tavaliselt märgitud riba komponendi korpuse ühel küljel.
+Diood – tagab elektrivoolu ainult ühes dioodis rektsioon. Anood pool ühendub üldiselt kõrgema punktiga energiat teie vooluringis. Katood tavaliselt ühendub madalama energia punktiga või maapinnale. Katoodile on tavaliselt märgitud riba komponendi korpuse ühel küljel.
 
 ![image](https://github.com/user-attachments/assets/3466dc77-b73f-4454-af4e-63736beea52c)
 
