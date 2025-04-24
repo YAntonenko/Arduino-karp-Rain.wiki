@@ -33,14 +33,6 @@ See koosneb reeglina protsessorist, mälust, sisendidest ja väljunditest ning k
 ![image](https://github.com/user-attachments/assets/1a005afa-1249-495c-b9d1-b0568fad6f97)
 
 ***
-
-### Capacitors
-
-Capacitors – need komponendid salvestavad ja taastavad
-rentida elektrienergiat ahelas. Kui vooluahela pinge on kõrgem kui see, mis on salvestatud kondensaator, see laseb voolul sisse voolata, annab kondensaatori laadimine. Kui vooluring on pinge on madalam, salvestatud laeng vabaneb. Tihti asetatakse voolu ja maa lähedale andur või mootor, mis aitab kõikumisi tasandada pinges.
-
-
-***
 ### Batery Snap
 
 Batery Snap – kasutatakse 9V aku ühendamiseks
