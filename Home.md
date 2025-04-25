@@ -165,4 +165,22 @@ Servo mootor - seda kontrollitakse Arduinost elektriimpulsside saatmine.
 ## Project 06 - Light Theremin
 ![image](https://github.com/user-attachments/assets/bab68cca-9bc8-46ba-b359-bb85073a4cd1)
 
+***
+## Project 07 - Keyboard Instrument
+![image](https://github.com/user-attachments/assets/18bd3865-f3dc-46a5-80ad-07600939807d)
 
+***
+
+## Project 08 - Digital Hourglass
+![image](https://github.com/user-attachments/assets/2efb9c82-d749-4929-be97-ecc439673b8f)
+
+***
+
+## Project 09 - Motorized Pinwheel
+![image](https://github.com/user-attachments/assets/010cc7c8-4d13-4969-8114-d8cebee3899a)
+
+***
+## Project 12 - Knock Lock
+![image](https://github.com/user-attachments/assets/f8397726-a221-42a2-883e-3d6fe6abab12)
+
+***
