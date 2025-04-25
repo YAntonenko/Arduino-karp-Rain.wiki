@@ -4,7 +4,7 @@
 
 ### Miniarvutid
 
-Miniarvutid ongi sõna otseses mõttes eriti pisikesed arvutid (Single-Board Computers). Seega on neile olemas arvutile kõik omased komponendid: protsessor, mälu, graafikakiirendi, USB ja näiteks Ethernet liides. Ja see on palju võimsam kui mikrokontroller. Miniarvutitele on olemas ka kõiksugu lisavidinaid (ekraanid, andurid jt) ning mida on võimalik oma programmiga juhtida.
+Miniarvutid ongi sõna otseses mõttes eriti pisikesed arvutid (Single-Board Computers). Seega on neile olemas arvutile kõik omased komponendid: protsessor, mälu, graafikakiirendi, USB ja näiteks Ethernet liides.
 
 ![image](https://github.com/user-attachments/assets/d1019943-19b6-43b1-b95a-5eb4c0eff5cd)
 
@@ -13,7 +13,7 @@ Miniarvutid ongi sõna otseses mõttes eriti pisikesed arvutid (Single-Board Com
 
 Breadboard – tahvel, millele saab ehitada elektroonilised ahelad. 
 See on nagu plaastri paneel aukude read, mis võimaldavad ühendada juhtmeid
-ja komponendid koos. Versioonid, mis uuesti saadaval on jootmine, samuti sol- siin kasutatud der-less tüüpi.
+ja komponendid koos.
 
 ![image](https://github.com/user-attachments/assets/4b3e77e9-6866-4641-8705-5f5cb008e8d9)
 
@@ -28,7 +28,7 @@ Jumper wires – kasutage neid komponentide ühendamiseks üksteisega leivaplaad
 
 ### Mikrokontrollerid
 Mikrokontroller on kivi/kiip, mille sees on pisike arvuti (Computer on a Chip).
-See koosneb reeglina protsessorist, mälust, sisendidest ja väljunditest ning kõik ühe kivi sees. Selle sisendite külge saab lisada erinevaid andureid, mille andmeid saab programmi abil juhtida ning saata näiteks väljundis olevale ekraanile.
+See koosneb reeglina protsessorist, mälust, sisendidest ja väljunditest ning kõik ühe kivi sees.
 
 ![image](https://github.com/user-attachments/assets/1a005afa-1249-495c-b9d1-b0568fad6f97)
 
@@ -37,7 +37,7 @@ See koosneb reeglina protsessorist, mälust, sisendidest ja väljunditest ning k
 
 Batery Snap – kasutatakse 9V aku ühendamiseks
 toitejuhtmed, mida saab hõlpsasti ühendada a
-leivalaud või teie Arduino. Need magnetväljad tõmbavad magneteid ligi ja tõrjuvad neid, pannes võlli pöörlema. Kui elektri suund on vastupidine, pöörleb mootor vastupidises suunas.
+leivalaud või teie Arduino. Need magnetväljad tõmbavad magneteid ligi ja tõrjuvad neid, pannes võlli pöörlema.
 
 ![image](https://github.com/user-attachments/assets/31b52d18-c847-4d3f-9f09-007abc0cf446)
 
@@ -60,7 +60,7 @@ magnetiseeritakse, kui vool läbib neid.
 ***
 ### Resistors
 
-Resistors – takistavad elektrienergia voolu ahelas, muutes pinget ja voolu selle tulemusena. Takisti väärtusi mõõdetakse oomi (mida esindab kreeka oomega charnäitleja: Ω). Värvilised triibud külgedel takistid näitavad nende väärtust (vt takisti värvi kooditabel).
+Resistors – takistavad elektrienergia voolu ahelas, muutes pinget ja voolu selle tulemusena. Värvilised triibud külgedel takistid näitavad nende väärtust (vt takisti värvi kooditabel).
 
 ![image](https://github.com/user-attachments/assets/1fe5e906-b60e-4a52-bc72-b24b35bfd4ed)
 
