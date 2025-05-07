@@ -1,4 +1,10 @@
+
 # ARDUINO
+
+## _Autorid: Yuna, Vladyslava_
+
+
+
 
 ## ELEMENDID:
 
@@ -180,7 +186,21 @@ Servo mootor - seda kontrollitakse Arduinost elektriimpulsside saatmine.
 ![image](https://github.com/user-attachments/assets/010cc7c8-4d13-4969-8114-d8cebee3899a)
 
 ***
+
+## Project 10 - Zoetrope
+
+![image](https://github.com/user-attachments/assets/d345093a-f4bc-4df3-9a4f-038d3a34972a)
+
+
+***
+
+##  Project 11 - Crystal Ball
+
+![image](https://github.com/user-attachments/assets/5bc6f2b9-67c6-489d-bb77-bc7025cacdda)
+![image](https://github.com/user-attachments/assets/254f4fd2-3086-41cc-8072-40dd316d4982)
+
+
+***
 ## Project 12 - Knock Lock
 ![image](https://github.com/user-attachments/assets/f8397726-a221-42a2-883e-3d6fe6abab12)
 
-***
