@@ -146,7 +146,6 @@ Servo mootor - seda kontrollitakse Arduinost elektriimpulsside saatmine.
 
 ## Project 01 - Get to Know Your Tools
 ![image](https://github.com/user-attachments/assets/5ef11cd7-fa77-4402-abc2-bda1eb9d0755)
-![image](https://github.com/user-attachments/assets/5520ec88-3db9-4b49-b455-94765bb810fc)
 
 ***
 
