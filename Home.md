@@ -1,7 +1,7 @@
 
 # ARDUINO
 
-## _Autorid: Yuna, Vladyslava_
+## _Autorid: Yuna_
 
 
 
